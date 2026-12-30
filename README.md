@@ -12,6 +12,6 @@
     - Finding and solving applied problems (current primary focus is car crash mitigation)
     - Bayesian stats and probabilistic programming
     - Geospatial data analysis
-    - Bureaucratic paperwork organization optimization (feel free to ask me about this one if you're curious)
+    - Bureaucratic paperwork organization optimization (ask me about this one if you're curious)
 - Feel free to check out [my blog](https://c-a-s-t-l-e.github.io)
 
