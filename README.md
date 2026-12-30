@@ -7,7 +7,7 @@
 
 ### About Me
 - PhD Student at the University of Tennessee, Knoxville ([Data Science and Engineering](https://bredesencenter.utk.edu))
-- Work in the [Center for Transportation Research](https://ctr.utk.edu)
+- Work at the [Center for Transportation Research](https://ctr.utk.edu)
 - Interested in:
     - Finding and solving applied problems (current primary focus is car crash mitigation)
     - Bayesian stats and probabilistic programming
