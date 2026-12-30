@@ -1,35 +1,17 @@
-<!--
-**c-a-s-t-l-e/c-a-s-t-l-e** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Abram
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Georges_Lemmen_-_Plage_%C3%A0_Heist.jpg/1280px-Georges_Lemmen_-_Plage_%C3%A0_Heist.jpg" alt="Plage à Heist by Georges Lemmen" width="400">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- ⚡ Fun fact: ...
--->
 
-# 👋 Hey, I'm Abram!
+### About Me
+- PhD Student at the University of Tennessee, Knoxville ([Data Science and Engineering](https://bredesencenter.utk.edu))
+- Work in the [Center for Transportation Research](https://ctr.utk.edu)
+- Interested in:
+    - Finding and solving applied problems (current primary focus is car crash mitigation)
+    - Bayesian stats and probabilistic programming
+    - Geospatial data analysis
+    - Bureaucratic paperwork organization optimization (feel free to ask me about this one if you're curious)
+- Feel free to check out [my blog](https://c-a-s-t-l-e.github.io)
 
-### 📖 About
-- 🔭 I’m currently working on a PhD in Data Science and Engineering at the University of Tennessee through the [Bredesen Center](https://bredesencenter.utk.edu).
-- 👯 I’m looking to collaborate on open source projects that involve **transportation, legal, and/or open government data** in general.
-- 📫 How to reach me: **castle676767 @ gee mail .com**
-- ✍️ Feel free to check out [my blog](https://c-a-s-t-l-e.github.io).
-
-### 🛠️ Skills
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?logo=R&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-E34234?logo=rust&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-
-<!--
-### 📂 Featured Projects
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| [Repo 1](link) | A cool app | React, Node.js |
-| [Repo 2](link) | Data analysis | Python, Pandas |
--->
